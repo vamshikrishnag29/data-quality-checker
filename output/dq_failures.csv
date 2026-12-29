@@ -1,0 +1,114 @@
+row_number,column,check,severity,value
+31,customer_id,unique,error,C00456
+37,customer_id,unique,error,C00495
+51,customer_id,unique,error,C00491
+59,customer_id,unique,error,C00452
+68,customer_id,unique,error,C00453
+106,customer_id,unique,error,C00456
+126,customer_id,unique,error,C00494
+134,customer_id,unique,error,C00451
+174,customer_id,unique,error,C00492
+197,customer_id,unique,error,C00493
+208,customer_id,unique,error,C00451
+209,customer_id,unique,error,C00454
+259,customer_id,unique,error,C00457
+265,customer_id,unique,error,C00494
+283,customer_id,unique,error,C00457
+347,customer_id,unique,error,C00455
+359,customer_id,unique,error,C00452
+398,customer_id,unique,error,C00493
+434,customer_id,unique,error,C00492
+442,customer_id,unique,error,C00455
+458,customer_id,unique,error,C00454
+463,customer_id,unique,error,C00458
+484,customer_id,unique,error,C00458
+487,customer_id,unique,error,C00495
+489,customer_id,unique,error,C00453
+498,customer_id,unique,error,C00491
+48,name,not_null,error,
+76,name,not_null,error,
+136,name,not_null,error,
+218,name,not_null,error,
+243,name,not_null,error,
+272,name,not_null,error,
+278,name,not_null,error,
+345,name,not_null,error,
+375,name,not_null,error,
+401,name,not_null,error,
+407,name,not_null,error,
+476,name,not_null,error,
+23,name,no_spaces_around,warning, Customer 0021
+103,name,no_spaces_around,warning, Customer 0165
+163,name,no_spaces_around,warning, Customer 0381
+368,name,no_spaces_around,warning, Customer 0031
+21,email,regex,error,anna@
+24,email,regex,error,@mail.com
+46,email,regex,error,kate@@x.com
+69,email,regex,error,john.example.com
+108,email,regex,error,kate@@x.com
+191,email,regex,error,john.example.com
+215,email,regex,error,@mail.com
+280,email,regex,error,bob smith@x.com
+295,email,regex,error,john.example.com
+353,email,regex,error,john.example.com
+382,email,regex,error,bob smith@x.com
+389,email,regex,error,@mail.com
+392,email,regex,error,bob smith@x.com
+436,email,regex,error,john.example.com
+444,email,regex,error,@mail.com
+15,phone,regex,error,(404) 555 0101
+32,phone,regex,error,12345
+57,phone,regex,error,12345
+80,phone,regex,error,12345
+221,phone,regex,error,abcdefghij
+339,phone,regex,error,555-1234
+39,age,range,error,abc
+49,age,range,error,17
+91,age,range,error,abc
+123,age,range,error,0
+198,age,range,error,-3
+200,age,range,error,999
+311,age,range,error,17
+317,age,range,error,abc
+358,age,range,error,17
+371,age,range,error,0
+383,age,range,error,0
+445,age,range,error,999
+446,age,range,error,abc
+453,age,range,error,abc
+483,age,range,error,999
+25,state,allowed_values,error,ga
+104,state,allowed_values,error,ga
+294,state,allowed_values,error,ga
+341,state,allowed_values,error,Georgia
+362,state,allowed_values,error,99
+369,state,allowed_values,error,99
+372,state,allowed_values,error,XX
+376,state,allowed_values,error,99
+499,state,allowed_values,error,99
+6,signup_date,date_format,error,20240506
+38,signup_date,date_format,error,20240506
+43,signup_date,date_format,error,31/02/2024
+112,signup_date,date_format,error,20240506
+165,signup_date,date_format,error,20240506
+168,signup_date,date_format,error,20240506
+172,signup_date,date_format,error,2024/05/06
+189,signup_date,date_format,error,20240506
+207,signup_date,date_format,error,20240506
+268,signup_date,date_format,error,2024-13-01
+274,signup_date,date_format,error,20240506
+346,signup_date,date_format,error,31/02/2024
+417,signup_date,date_format,error,20240506
+491,signup_date,date_format,error,2024/05/06
+33,region_id,foreign_key,error,R9
+99,region_id,foreign_key,error,R9
+130,region_id,foreign_key,error,R9
+251,region_id,foreign_key,error,R9
+313,region_id,foreign_key,error,R9
+340,region_id,foreign_key,error,R9
+426,region_id,foreign_key,error,R9
+265,(whole table),no_duplicate_rows,error,
+398,(whole table),no_duplicate_rows,error,
+434,(whole table),no_duplicate_rows,error,
+487,(whole table),no_duplicate_rows,error,
+498,(whole table),no_duplicate_rows,error,

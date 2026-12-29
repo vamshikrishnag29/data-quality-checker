@@ -1,0 +1,39 @@
+{
+  "dataset": "customers",
+  "columns": {
+    "customer_id": [
+      {"check": "not_null"},
+      {"check": "unique"},
+      {"check": "regex", "pattern": "C\\d{5}"}
+    ],
+    "name": [
+      {"check": "not_null"},
+      {"check": "no_spaces_around", "severity": "warning"}
+    ],
+    "email": [
+      {"check": "regex", "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"}
+    ],
+    "phone": [
+      {"check": "regex", "pattern": "\\d{3}-\\d{3}-\\d{4}"}
+    ],
+    "age": [
+      {"check": "range", "min": 18, "max": 100}
+    ],
+    "state": [
+      {"check": "allowed_values", "values": ["GA", "TX", "IL", "CA", "NY", "WA", "FL", "OH"]}
+    ],
+    "signup_date": [
+      {"check": "date_format", "format": "%Y-%m-%d", "not_future": true}
+    ],
+    "region_id": [
+      {"check": "foreign_key", "file": "sample_data/regions.csv", "column": "region_id"}
+    ],
+    "credit_limit": [
+      {"check": "range", "min": 0}
+    ]
+  },
+  "table_checks": [
+    {"check": "no_duplicate_rows"},
+    {"check": "row_count_between", "min": 1}
+  ]
+}

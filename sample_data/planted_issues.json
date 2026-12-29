@@ -1,0 +1,12 @@
+{
+  "name / not_null": 12,
+  "email / regex": 15,
+  "phone / regex": 6,
+  "age / range": 15,
+  "state / allowed_values": 9,
+  "signup_date / date_format": 14,
+  "region_id / foreign_key": 7,
+  "name / no_spaces_around": 4,
+  "customer_id / unique": 26,
+  "(whole table) / no_duplicate_rows": 5
+}
